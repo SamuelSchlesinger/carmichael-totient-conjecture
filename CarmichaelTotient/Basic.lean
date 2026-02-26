@@ -5,8 +5,8 @@ namespace CarmichaelTotient
 theorem hasAtLeastTwoPositiveTotientPreimages_one :
     HasAtLeastTwoPositiveTotientPreimages 1 := by
   refine ⟨1, 2, by decide, by decide, by decide, ?_, ?_⟩
-  · simpa using Nat.totient_one
-  · simpa using Nat.totient_two
+  · simp
+  · simp
 
 theorem hasAtLeastTwoPositiveTotientPreimages_two :
     HasAtLeastTwoPositiveTotientPreimages 2 := by
